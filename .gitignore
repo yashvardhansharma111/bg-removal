@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# Data + model artifacts (anything large or local-only)
+data/*/
+!data/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+history.json
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+Pillow>=10.0.0
+opencv-python>=4.8.0
+scikit-image>=0.21.0
+tqdm>=4.65.0
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+pydantic>=2.0.0
+pycocotools>=2.0.7
+PyYAML>=6.0
+kagglehub>=0.2.5
+transformers>=4.40.0
+huggingface-hub>=0.20.0
+accelerate>=0.26.0
